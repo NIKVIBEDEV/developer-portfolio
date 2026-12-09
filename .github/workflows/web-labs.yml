@@ -1,0 +1,33 @@
+name: Web portfolio reference checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Commerce inventory and checkout tests
+        run: python3 -m unittest discover -s labs/commerce -v
+      - name: CRM state and metrics tests
+        run: node --test labs/crm/model.test.mjs
+      - name: JavaScript syntax checks
+        run: |
+          node --check labs/commerce/app.js
+          node --check labs/crm/app.mjs
+      - name: Install browser test tools
+        run: |
+          python3 -m pip install 'playwright>=1.49,<2'
+          python3 -m playwright install --with-deps chromium
+      - name: Browser flows and screenshot artifacts
+        run: python3 scripts/browser_checks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-lab-previews
+          path: previews/
