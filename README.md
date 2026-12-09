@@ -1,4 +1,4 @@
-# Nikhil Malke — Developer Portfolio
+# nikhilmalke.cv — Developer Portfolio
 
 Responsive static portfolio starter for a software developer and technical founder. Built with semantic HTML and CSS; no framework, external scripts or credentials required.
 
@@ -24,3 +24,9 @@ The site is ready for static hosting configuration. GitHub Pages or another stat
 
 
 [Developer profile](https://github.com/NIKVIBEDEV) · [IncoTeam](https://incoteam.in)
+
+## Google Stitch design project
+
+[Portfolio website domain](https://nikhilmalke.cv) · [Design-to-code case study](docs/stitch-portfolio.md)
+
+The original design was explored in Google Stitch; this repository is a separate implementation starter. Live site access has not been verified. Domain and deployment configuration are unchanged.
