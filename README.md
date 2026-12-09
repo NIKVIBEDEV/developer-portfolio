@@ -1,4 +1,4 @@
-# Nikhil Namdev Malke — Developer Portfolio
+# Nikhil Malke — Developer Portfolio
 
 Responsive static portfolio starter for a software developer and technical founder. Built with semantic HTML and CSS; no framework, external scripts or credentials required.
 
